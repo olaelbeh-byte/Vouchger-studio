@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f6fa;
+    color: #292532;
+}
+
+header {
+    background: white;
+    padding: 25px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header span {
+    color: #8b5cf6;
+}
+
+header p {
+    color: #888;
+}
+
+main {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.editor, .preview {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px #00000008;
+}
+
+.editor > p {
+    color: #888;
+    margin: 10px 0 20px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 65px;
+}
+
+.themes {
+    display: flex;
+    gap: 12px;
+    margin: 12px 0 20px;
+}
+
+.theme {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid white;
+    cursor: pointer;
+    outline: 1px solid #ddd;
+}
+
+.beige { background: #f4eadb; }
+.pink { background: #fce8ef; }
+.black { background: #17151c; }
+.green { background: #e3f3ec; }
+.blue { background: #e8efff; }
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+#random, #print {
+    padding: 12px 15px;
+    border-radius: 9px;
+    margin: 5px 3px 0 0;
+    background: #8b5cf6;
+    color: white;
+    font-weight: bold;
+}
+
+#print {
+    background: #292532;
+}
+
+.preview {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.preview h2 {
+    margin-bottom: 20px;
+}
+
+.voucher {
+    color: #65472c;
+    background: #f4eadb;
+    min-height: 330px;
+    padding: 35px 20px;
+    border-radius: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    transition: .3s;
+}
+
+.voucher h1 {
+    font-size: 65px;
+}
+
+.voucher h3 {
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+.voucher p {
+    font-size: 14px;
+}
+
+.coupon-code {
+    border: 1px dashed currentColor;
+    padding: 10px 25px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.coupon-code h2 {
+    margin: 0;
+    letter-spacing: 3px;
+}
+
+.coupon-code small {
+    font-size: 10px;
+}
+
+.voucher.pink {
+    background: #fce8ef;
+    color: #762b49;
+}
+
+.voucher.black {
+    background: #17151c;
+    color: #f3d89b;
+}
+
+.voucher.green {
+    background: #e3f3ec;
+    color: #205b47;
+}
+
+.voucher.blue {
+    background: #e8efff;
+    color: #263f78;
+}
+
+@media(max-width: 800px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+    }
+
+    header, .editor, .preview > h2 {
+        display: none;
+    }
+
+    main {
+        display: block;
+        margin: 0;
+        padding: 0;
+    }
+
+    .preview {
+        box-shadow: none;
+        padding: 0;
+    }
+
+    .voucher {
+        min-height: 350px;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voucher Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>VOUCHER <span>STUDIO</span></h2>
+    <p>Create your own gift voucher</p>
+</header>
+
+<main>
+    <section class="editor">
+        <h1>Design Your Voucher</h1>
+        <p>Customize your voucher and see the result instantly.</p>
+
+        <label>Brand Name</label>
+        <input id="brand" value="YOUR BRAND">
+
+        <label>Offer Type</label>
+        <select id="type">
+            <option>Special Discount</option>
+            <option>Gift Voucher</option>
+            <option>Exclusive Offer</option>
+            <option>Special Deal</option>
+        </select>
+
+        <label>Discount Value</label>
+        <input id="discount" value="20%">
+
+        <label>Voucher Title</label>
+        <input id="title" value="SPECIAL GIFT">
+
+        <label>Message</label>
+        <textarea id="message">A little something special, just for you.</textarea>
+
+        <label>Coupon Code</label>
+        <input id="code" value="GIFT20">
+
+        <label>Expiry Date</label>
+        <input type="date" id="expiry" value="2027-01-31">
+
+        <label>Choose Theme</label>
+        <div class="themes">
+            <button class="theme beige" data-theme="beige"></button>
+            <button class="theme pink" data-theme="pink"></button>
+            <button class="theme black" data-theme="black"></button>
+            <button class="theme green" data-theme="green"></button>
+            <button class="theme blue" data-theme="blue"></button>
+        </div>
+
+        <button id="random">Generate Random Code</button>
+        <button id="print">Print / Save PDF</button>
+    </section>
+
+    <section class="preview">
+        <h2>Live Preview</h2>
+
+        <div class="voucher beige" id="voucher">
+            <h3 id="pBrand">YOUR BRAND</h3>
+            <p id="pType">Special Discount</p>
+            <h1 id="pDiscount">20%</h1>
+            <h2 id="pTitle">SPECIAL GIFT</h2>
+            <p id="pMessage">A little something special, just for you.</p>
+
+            <div class="coupon-code">
+                <h2 id="pCode">GIFT20</h2>
+                <small>COUPON CODE</small>
+            </div>
+
+            <p id="pExpiry">Valid until: 31/01/2027</p>
+        </div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
